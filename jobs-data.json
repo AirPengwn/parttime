@@ -8971,5 +8971,52 @@
     "id": "job-392",
     "town": "Old Saybrook",
     "first_seen": "2026-10-08"
+  },
+  {
+    "title": "Office Administrator (Part-Time)",
+    "employer": "More to Say (Pediatric Therapy Center)",
+    "categories": [
+      "Admin"
+    ],
+    "location": "Branford, CT",
+    "distance": "~7 mi (Branford)",
+    "type": "Part-time",
+    "pay": "$19–$21/hr",
+    "schedule": "Weekdays",
+    "summary": "Front and back office support for a pediatric speech, language, feeding, and occupational therapy practice. Duties include patient reception, scheduling, insurance verification, and billing support. Full-time and part-time opportunities available.",
+    "source": "More to Say — moretosay.hrpartner.io",
+    "url": "https://moretosay.hrpartner.io/jobs/office-administrator-5eggp",
+    "hours_week": "Part-time",
+    "posted": "2026",
+    "benefits": "Wellness program, employee referral program",
+    "experience": "Office or medical administrative experience preferred",
+    "apply_method": "Apply online at moretosay.hrpartner.io",
+    "id": "job-393",
+    "town": "Branford",
+    "first_seen": "2026-11-26"
+  },
+  {
+    "title": "Hospital Access Representative (Part-Time)",
+    "employer": "Middlesex Health (Shoreline Medical Center)",
+    "categories": [
+      "Admin",
+      "Health"
+    ],
+    "location": "Westbrook, CT",
+    "distance": "~15 mi (Westbrook)",
+    "type": "Part-time",
+    "pay": "~$18–$28/hr (est.)",
+    "schedule": "2nd shift; primarily evenings with alternating weekends",
+    "summary": "Patient registration and access coordination at Middlesex Health's Shoreline Medical Center in Westbrook. Responsibilities include verifying insurance, registering patients, scheduling, and administrative intake tasks. Benefits-eligible, 28–30 hour per week role with shift differentials.",
+    "source": "Middlesex Health via recruiter.com / snagajob.com",
+    "url": "https://jobs.recruiter.com/jobs/5325580075-hospital-access-representative",
+    "hours_week": "28–30",
+    "posted": "2026",
+    "benefits": "Benefits-eligible (medical, dental, 403(b) retirement, PTO, shift differential)",
+    "experience": "1 year hospital or medical office experience preferred; insurance and medical terminology knowledge helpful",
+    "apply_method": "Apply online via Middlesex Health careers portal or recruiter.com listing",
+    "id": "job-394",
+    "town": "Westbrook",
+    "first_seen": "2026-11-26"
   }
 ]
